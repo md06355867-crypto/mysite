@@ -1,624 +1,186 @@
-k
-
 <!DOCTYPE html>
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ffffff">
-<title>রাজু ভাই | পুরাতন মোবাইল ও চুল ক্রয় কেন্দ্র</title>
-
+<meta name="theme-color" content="#0b6b4d">
+<meta name="description" content="পুরাতন ও ভাঙা মোবাইল এবং মেয়েদের আঁচড়ানো চুল কেনা হয়। বাড়িতে এসে সামনে ওজন করে সঙ্গে সঙ্গে নগদ টাকা। WhatsApp বা Facebook-এ যোগাযোগ করুন।">
+<title>রাজু ভাই | পুরাতন মোবাইল ও চুল ক্রয়</title>
 <style>
+:root{--bg:#f4f8f6;--card:#fff;--text:#13201b;--muted:#5a6b64;--line:#e1e9e5;--brand:#0b6b4d;--soft:#e6f5ee;--gold:#f2b632;--wa:#25d366;--fb:#1877f2}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1613;--card:#15221d;--text:#eaf3ef;--muted:#9bb0a7;--line:#25362f;--soft:#143024;--brand:#2fc592}}
+:root[data-theme="dark"]{--bg:#0d1613;--card:#15221d;--text:#eaf3ef;--muted:#9bb0a7;--line:#25362f;--soft:#143024;--brand:#2fc592}
 *{margin:0;padding:0;box-sizing:border-box}
-
-body{
-  font-family:"Noto Sans Bengali","Hind Siliguri",Arial,sans-serif;
-  background:#f7f9fc;
-  color:#172033;
-  line-height:1.7;
-}
-
-a{text-decoration:none;color:inherit}
-.container{width:92%;max-width:1120px;margin:auto}
-
-header{
-  background:#fff;
-  border-bottom:1px solid #e8edf3;
-  position:sticky;
-  top:0;
-  z-index:20;
-}
-
-.nav{
-  min-height:65px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-}
-
-.logo{font-size:23px;font-weight:900;color:#087c59}
-.logo span{color:#172033}
-
-.nav a{
-  background:#087c59;
-  color:white;
-  padding:9px 17px;
-  border-radius:9px;
-  font-size:14px;
-}
-
-.pinned-address{
-  background:#087c59;
-  color:white;
-  text-align:center;
-  padding:9px 8px;
-  font-size:13px;
-  font-weight:bold;
-}
-
-.hero{
-  padding:75px 15px;
-  text-align:center;
-  background:linear-gradient(135deg,#eafff5,#f5faff);
-}
-
-.hero h1{font-size:36px;color:#123c31;margin-bottom:12px}
-.hero p{color:#526273;font-size:17px}
-
-.hero-buttons{
-  margin-top:25px;
-  display:flex;
-  justify-content:center;
-  gap:12px;
-  flex-wrap:wrap;
-}
-
-.btn{
-  display:inline-block;
-  padding:12px 23px;
-  border-radius:10px;
-  font-weight:bold;
-  background:#087c59;
-  color:white;
-  border:0;
-  cursor:pointer;
-  font-size:15px;
-}
-
-.btn.secondary{
-  background:#fff;
-  color:#087c59;
-  border:1px solid #087c59;
-}
-
-.section{padding:60px 0}
-
-.section-title{
-  text-align:center;
-  margin-bottom:32px;
-}
-
-.section-title h2{font-size:29px;color:#172f43}
-.section-title p{color:#718096;margin-top:5px}
-
-/* MOBILE CARDS */
-.phone-showcase{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:22px;
-}
-
-.product{
-  background:white;
-  border:1px solid #e8edf3;
-  border-radius:16px;
-  overflow:hidden;
-  box-shadow:0 5px 20px rgba(20,40,60,.05);
-  transition:.25s;
-}
-
-.product:hover{
-  transform:translateY(-5px);
-  box-shadow:0 12px 25px #10203012;
-}
-
-.product-visual{
-  height:240px;
-  background:linear-gradient(145deg,#edf4f3,#ffffff);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:15px;
-}
-
-.product-visual svg{width:100%;height:100%;max-width:280px}
-
-.product-info{padding:19px}
-.product-info h3{font-size:19px;margin-bottom:7px}
-
-.price{
-  font-size:23px;
-  font-weight:900;
-  color:#087c59;
-}
-
-.product-info p{
-  font-size:14px;
-  color:#748092;
-  margin-top:5px;
-}
-
-/* HAIR SECTION */
-.hair-grid{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:22px;
-}
-
-.hair-card{
-  background:white;
-  border:1px solid #e8edf3;
-  border-radius:16px;
-  overflow:hidden;
-  box-shadow:0 5px 20px rgba(20,40,60,.04);
-}
-
-.hair-visual{
-  height:230px;
-  background:linear-gradient(145deg,#f5f3ef,#ffffff);
-  padding:12px;
-}
-
-.hair-visual svg{width:100%;height:100%}
-
-.hair-info{padding:20px}
-.hair-info h3{font-size:21px}
-
-.hair-price{
-  font-size:25px;
-  color:#087c59;
-  font-weight:900;
-}
-
-.hair-info p{color:#687789;font-size:14px}
-
-.notice{
-  background:#eafff4;
-  border:1px solid #b8ead2;
-  padding:25px;
-  border-radius:15px;
-  text-align:center;
-  margin-top:28px;
-}
-
-.notice h3{font-size:22px;color:#087c59}
-.notice p{color:#385c4e;margin-top:8px}
-.notice strong{color:#075e42}
-
-/* BENEFITS */
-.benefits{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:15px;
-  margin-top:25px;
-}
-
-.benefit{
-  background:white;
-  padding:22px;
-  border-radius:13px;
-  text-align:center;
-  border:1px solid #e9edf2;
-}
-
-.benefit .emoji{font-size:30px}
-.benefit h3{font-size:17px;margin-top:8px}
-.benefit p{font-size:13px;color:#718096}
-
-/* CONTACT */
-.contact{
-  background:#eaf3f0;
-  padding:55px 0;
-}
-
-.contact-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:25px;
-}
-
-.contact-box{
-  background:white;
-  padding:25px;
-  border-radius:15px;
-  box-shadow:0 5px 20px #00000008;
-}
-
-.contact-box h3{font-size:22px;margin-bottom:15px}
-
-.contact-box p{
-  margin:12px 0;
-  color:#566575;
-  word-break:break-word;
-}
-
-.contact-box a{color:#087c59;font-weight:bold}
-
-input,textarea{
-  width:100%;
-  padding:13px;
-  border:1px solid #dce3e9;
-  border-radius:9px;
-  margin:8px 0 14px;
-  font-family:inherit;
-  font-size:15px;
-  outline:none;
-}
-
-input:focus,textarea:focus{border-color:#087c59}
-
-textarea{height:115px;resize:vertical}
-
-#status{font-size:13px;color:#087c59;margin-top:10px}
-
-footer{
-  background:#172b30;
-  color:#dce8e3;
-  padding:25px 10px;
-  text-align:center;
-  font-size:14px;
-}
-
-footer strong{color:#64d9a9}
-
-@media(max-width:750px){
-  .phone-showcase{grid-template-columns:1fr}
-  .hair-grid{grid-template-columns:1fr}
-  .contact-grid{grid-template-columns:1fr}
-  .benefits{grid-template-columns:1fr}
-  .hero h1{font-size:28px}
-}
-
-@media(max-width:430px){
-  .logo{font-size:19px}
-  .nav a{font-size:12px;padding:8px 11px}
-  .hero{padding:55px 10px}
-  .section{padding:45px 0}
-  .pinned-address{font-size:11px}
-}
-</style>
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.75;padding-top:env(safe-area-inset-top,0px);padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+a{color:inherit;text-decoration:none}
+.wrap{width:92%;max-width:1080px;margin:auto}
+.top{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:30}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:10px}
+.brand{font-weight:900;font-size:21px;color:var(--brand);line-height:1.2}
+.brand small{display:block;font-size:11px;font-weight:600;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 24px;border-radius:12px;font-weight:800;font-size:16px;color:#fff;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0003}
+.btn svg{width:22px;height:22px;fill:currentColor;flex:none}
+.btn.wa{background:var(--wa);color:#06361a}.btn.fb{background:var(--fb)}.btn.sm{padding:9px 15px;font-size:14px;border-radius:10px}
+.hero{background:linear-gradient(150deg,#0a5f45,#0f8f68 65%,#1aa97d);color:#fff;padding:54px 0 64px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:#ffffff12}
+.hero:before{width:320px;height:320px;right:-100px;top:-100px}.hero:after{width:200px;height:200px;left:-70px;bottom:-90px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.badge{display:inline-block;background:#ffffff26;border:1px solid #ffffff40;padding:6px 15px;border-radius:99px;font-size:13px;font-weight:700;margin-bottom:14px}
+.hero h1{font-size:clamp(28px,5.5vw,44px);line-height:1.3;margin-bottom:12px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:17px;opacity:.96}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
+.chips span{background:#ffffff1f;padding:5px 13px;border-radius:99px;font-size:14px;font-weight:600}
+.herocard{background:#ffffff1c;border:1px solid #ffffff35;border-radius:22px;padding:22px;backdrop-filter:blur(4px)}
+.herocard h3{font-size:18px;margin-bottom:10px}
+.herocard li{list-style:none;display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed #ffffff40;font-size:15px}
+.herocard li:last-child{border:0}.herocard b{color:var(--gold)}
+.herocard small{display:block;margin-top:10px;opacity:.85;font-size:12.5px}
+.route{background:var(--gold);color:#3a2a00;text-align:center;padding:10px;font-weight:700;font-size:14.5px}
+section{padding:52px 0}
+.title{text-align:center;margin-bottom:28px}.title h2{font-size:clamp(23px,4.5vw,31px)}.title p{color:var(--muted);margin-top:3px}
+.grid{display:grid;gap:18px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 6px 22px #0a2a2010}
+.pad{padding:20px}
+/* photo slots: real photo shows if file exists, otherwise icon */
+.photo{position:relative;height:210px;display:flex;align-items:center;justify-content:center;font-size:70px;background:linear-gradient(145deg,var(--soft),var(--card))}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pc h3{font-size:19px}.pc .amt{font-size:27px;font-weight:900;color:var(--brand)}.pc .amt small{font-size:13px;color:var(--muted);font-weight:600}
+.pc p{font-size:14px;color:var(--muted);margin-top:3px}
+.tag{position:absolute;top:12px;right:12px;z-index:2;background:var(--gold);color:#3a2a00;font-size:12px;font-weight:800;padding:3px 11px;border-radius:99px}
+.note{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center;margin-top:22px}.note strong{color:var(--brand)}
+.fine{font-size:13px;color:var(--muted);text-align:center;margin-top:12px}
+.step{text-align:center;padding:22px 16px}.step .n{width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;margin:0 auto 10px}
+.step h3{font-size:17px}.step p{font-size:14px;color:var(--muted)}
+.trust{background:var(--soft)}.tc{text-align:center;padding:22px 16px}.tc .em{font-size:34px}.tc h3{font-size:17px}.tc p{font-size:13.5px;color:var(--muted)}
+.about{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center;padding:22px}
+.about .photo{height:200px;border-radius:16px;overflow:hidden}
+.about h3{font-size:21px;margin-bottom:6px}.about p{color:var(--muted)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::after{content:"＋";color:var(--brand)}details[open] summary::after{content:"－"}
+details p{color:var(--muted);margin-top:10px;font-size:15px}
+.contact{background:linear-gradient(150deg,#0a5f45,#0f8f68);color:#fff;text-align:center;border-radius:26px;padding:42px 22px}
+.contact h2{font-size:clamp(23px,4.5vw,31px)}.contact p{opacity:.95;margin-top:6px}
+.contact .num{font-size:25px;font-weight:900;margin:12px 0 18px}.contact .cta{justify-content:center}
+footer{text-align:center;color:var(--muted);font-size:13.5px;padding:10px 0 28px}footer strong{color:var(--brand)}
+.float{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--card);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;box-shadow:0 -6px 24px #0002}
+.float .btn{flex:1;padding:12px 8px;font-size:15px}
+.rv{opacity:0;transform:translateY(18px);transition:.6s}.rv.in{opacity:1;transform:none}
+@media(max-width:820px){.g3,.g4{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr}}
+@media(max-width:560px){.g2,.g3,.g4{grid-template-columns:1fr}.top .btn{display:none}.about{grid-template-columns:1fr}.photo{height:190px}section{padding:40px 0}}
+.photo svg{width:80%;height:80%}.sc{fill:none;stroke:var(--brand);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.addr{margin-top:10px;font-weight:600;color:var(--text)!important}</style>
 </head>
-
 <body>
 
-<!-- HEADER -->
-<header>
-  <div class="container nav">
-    <div class="logo">রাজু ভাই <span>ক্রয় কেন্দ্র</span></div>
-    <a href="#contact">যোগাযোগ করুন</a>
+<header class="top"><div class="wrap">
+  <div class="brand">রাজু ভাই<small>পুরাতন মোবাইল ও চুল ক্রয়</small></div>
+  <a class="btn wa sm" href="https://wa.me/8801915204359" target="_blank" rel="noopener">WhatsApp করুন</a>
+</div></header>
+
+<!-- সফরের লাইন: কোথায় আছেন লিখে বদলান -->
+<div class="route">🚶 প্রতিদিন ভিন্ন ভিন্ন গ্রামে ঘুরি। আজ কোথায় আছি জানতে WhatsApp-এ মেসেজ দিন।</div>
+
+<div class="hero"><div class="wrap">
+  <div>
+    <span class="badge">🏡 বাড়িতে এসে কেনা হয়</span>
+    <h1>আপনার <em>চুল</em> ও <em>পুরাতন মোবাইল</em> বিক্রি করুন, ঘরে বসেই</h1>
+    <p>ডাক দিলেই আপনার বাড়িতে আসব। সামনে ওজন করে সঙ্গে সঙ্গে নগদ টাকা। অল্প চুলও নেওয়া হয়।</p>
+    <div class="cta">
+      <a class="btn wa" href="https://wa.me/8801915204359?text=%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%81%20%E0%A6%AD%E0%A6%BE%E0%A6%87%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.1c-.25.7-1.45 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.62-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.2-1.6-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.06.92 2.21.08.15.13.32.03.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.06 1.13 1 2.09 1.32 2.39 1.47.3.15.47.13.65-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.08.12.08.72-.17 1.42z"/></svg>
+        WhatsApp-এ মেসেজ দিন</a>
+      <a class="btn fb" href="https://www.facebook.com/profile.php?id=61572335180009" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>
+        Facebook-এ যান</a>
+    </div>
+    <div class="chips"><span>✅ নগদ টাকা</span><span>✅ সামনে ওজন</span><span>✅ ৫ গ্রামেও চলবে</span></div>
   </div>
-
-  <div class="pinned-address">
-    📍 এরশাদের মোড়, ডেবিরডাঙ্গা বাজার, নীলফামারী বড় বাজার
+  <div class="herocard">
+    <h3>📋 এক নজরে আনুমানিক রেট</h3>
+    <ul>
+      <li><span>কাঁচা চুল</span><b>৳১২,০০০/কেজি পর্যন্ত</b></li>
+      <li><span>পাকা চুল</span><b>৳৪,৫০০/কেজি পর্যন্ত</b></li>
+      <li><span>বাটন ফোন</span><b>৳৫০ থেকে</b></li>
+      <li><span>টাচ ফোন</span><b>৳২০০–৩০০</b></li>
+    </ul>
+    <small>মান ও অবস্থা দেখে চূড়ান্ত দাম বলা হয়।</small>
   </div>
-</header>
+</div></div>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="container">
-    <h1>পুরাতন মোবাইল ও চুল বিক্রি করুন</h1>
-    <p>আপনার পুরাতন ও ভাঙা মোবাইল এবং মাথার চুল আমরা কিনে থাকি।</p>
-    <p><strong>বিশ্বাসের সাথে ন্যায্য দামে কেনাবেচা।</strong></p>
+<section id="rate"><div class="wrap">
+  <div class="title rv"><h2>আমরা যা কিনি</h2><p>নিজের জিনিসের সাথে মিলিয়ে দেখুন</p></div>
+  <div class="grid g4">
+    <div class="card pc rv"><div class="photo"><span class="tag">জনপ্রিয়</span><svg viewBox="0 0 200 160" aria-hidden="true"><defs><linearGradient id="hb" x2="0" y2="1"><stop stop-color="#4a3226"/><stop offset=".5" stop-color="#1a110d"/><stop offset="1" stop-color="#3b261b"/></linearGradient></defs><path d="M70 28Q100 14 130 28L140 138Q100 156 60 138Z" fill="url(#hb)"/><g fill="none" stroke="#9a7358" stroke-width="2.2" stroke-linecap="round" opacity=".75"><path d="M80 32Q76 90 72 140"/><path d="M92 27Q90 90 87 148"/><path d="M104 26Q104 90 104 150"/><path d="M116 27Q118 90 121 148"/><path d="M128 32Q132 90 136 140"/></g><rect x="64" y="22" width="72" height="15" rx="6" fill="#d9a441"/></svg><img src="images/hair-black.webp" alt="আঁচড়ানো কাঁচা চুল" loading="lazy" onerror="this.remove()"></div><div class="pad"><h3>কাঁচা চুল</h3><div class="amt">৳১২,০০০ <small>/কেজি পর্যন্ত</small></div><p>মেয়েদের আঁচড়ানো কাঁচা চুল</p></div></div>
+    <div class="card pc rv"><div class="photo"><svg viewBox="0 0 200 160" aria-hidden="true"><defs><linearGradient id="hg" x2="0" y2="1"><stop stop-color="#f0f0f0"/><stop offset=".5" stop-color="#8d8d8d"/><stop offset="1" stop-color="#d6d6d6"/></linearGradient></defs><path d="M70 28Q100 14 130 28L140 138Q100 156 60 138Z" fill="url(#hg)"/><g fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity=".75"><path d="M80 32Q76 90 72 140"/><path d="M92 27Q90 90 87 148"/><path d="M104 26Q104 90 104 150"/><path d="M116 27Q118 90 121 148"/><path d="M128 32Q132 90 136 140"/></g><rect x="64" y="22" width="72" height="15" rx="6" fill="#c0504d"/></svg><img src="images/hair-grey.webp" alt="আঁচড়ানো পাকা চুল" loading="lazy" onerror="this.remove()"></div><div class="pad"><h3>পাকা চুল</h3><div class="amt">৳৪,৫০০ <small>/কেজি পর্যন্ত</small></div><p>মেয়েদের আঁচড়ানো পাকা চুল</p></div></div>
+    <div class="card pc rv"><div class="photo"><svg viewBox="0 0 200 160" aria-hidden="true"><rect x="70" y="8" width="60" height="144" rx="11" fill="#2b3a45" stroke="#111" stroke-width="2"/><rect x="78" y="20" width="44" height="42" rx="4" fill="#9db0b8"/><path d="M79 22L121 60M121 22L79 60" stroke="#33444d" stroke-width="2"/><circle cx="100" cy="74" r="6" fill="#c7d2d6"/><path d="M80 90H120M80 105H120M80 120H120M80 135H120" stroke="#c7d2d6" stroke-width="9" stroke-dasharray="11 3.5"/></svg><img src="images/phone-button.webp" alt="পুরাতন বাটন ফোন" loading="lazy" onerror="this.remove()"></div><div class="pad"><h3>বাটন ফোন</h3><div class="amt">৳৫০ <small>থেকে</small></div><p>পুরাতন, ভাঙা বা নষ্ট হলেও</p></div></div>
+    <div class="card pc rv"><div class="photo"><svg viewBox="0 0 200 160" aria-hidden="true"><rect x="68" y="6" width="64" height="148" rx="14" fill="#1f2f3b" stroke="#111" stroke-width="2"/><rect x="74" y="18" width="52" height="118" rx="6" fill="#a9c0c9"/><path d="M75 20L125 134M124 22L76 135" stroke="#3a5360" stroke-width="2"/><path d="M84 70L102 86L94 102L112 118" stroke="#eef5f6" stroke-width="2.5" fill="none"/><circle cx="100" cy="145" r="4" fill="#cfd9dd"/></svg><img src="images/phone-touch.webp" alt="পুরাতন টাচ ফোন" loading="lazy" onerror="this.remove()"></div><div class="pad"><h3>টাচ ফোন</h3><div class="amt">৳২০০–৩০০ <small>আনুমানিক</small></div><p>পুরাতন ও নষ্ট স্মার্টফোন</p></div></div>
+  </div>
+  <div class="note rv"><strong>⭐ অল্প চুলও বিক্রি করতে পারবেন!</strong><br>১০০ বা ২০০ গ্রাম হতেই হবে এমন নয়। ৫ গ্রাম, ১০ গ্রাম, যেকোনো পরিমাণ নেওয়া হয়।</div>
+  <p class="fine">দাম চুলের মান, দৈর্ঘ্য ও ফোনের অবস্থা অনুযায়ী কমবেশি হতে পারে।</p>
+</div></section>
 
-    <div class="hero-buttons">
-      <a class="btn" href="#mobile">মোবাইল বিক্রি করুন</a>
-      <a class="btn secondary" href="#hair">চুল বিক্রি করুন</a>
+<section style="padding-top:0"><div class="wrap">
+  <div class="title rv"><h2>কীভাবে বিক্রি করবেন?</h2><p>মাত্র ৪টা সহজ ধাপ</p></div>
+  <div class="grid g4">
+    <div class="card step rv"><div class="n">১</div><h3>মেসেজ দিন</h3><p>WhatsApp বা Facebook-এ জানান কী বিক্রি করবেন</p></div>
+    <div class="card step rv"><div class="n">২</div><h3>ছবি পাঠান</h3><p>ছবি পাঠালে আনুমানিক দাম জানাব</p></div>
+    <div class="card step rv"><div class="n">৩</div><h3>আমি আসব</h3><p>আপনার এলাকায় এলে বাড়িতে এসে নেব</p></div>
+    <div class="card step rv"><div class="n">৪</div><h3>নগদ টাকা</h3><p>সামনে ওজন বা যাচাই করে সঙ্গে সঙ্গে টাকা</p></div>
+  </div>
+</div></section>
+
+<section class="trust"><div class="wrap">
+  <div class="card about rv">
+    <div class="photo"><svg viewBox="0 0 200 160" aria-hidden="true"><circle cx="100" cy="62" r="30" fill="#c9a07f"/><path d="M40 150Q44 104 100 104Q156 104 160 150Z" fill="#0b6b4d"/><path d="M70 50Q74 28 100 28Q128 28 130 50Q112 40 70 50Z" fill="#2b1d16"/></svg><img src="images/raju.webp" alt="রাজু ভাই" loading="lazy" onerror="this.remove()"></div>
+    <div><h3>আমি রাজু</h3><p>আমি গ্রামে গ্রামে ঘুরে পুরাতন মোবাইল ও মেয়েদের চুল কিনি। কোনো লুকোচুরি নেই, আপনার সামনেই ওজন, আপনার সামনেই টাকা। যেকোনো প্রশ্নে সরাসরি মেসেজ দিন।</p><p class="addr">📍 <strong>আমার এলাকা:</strong> এরশাদের মোড়, ডেবিরডাঙ্গা বাজার, নীলফামারী বড় বাজার</p></div>
+  </div>
+  <div class="grid g3" style="margin-top:18px">
+    <div class="card tc rv"><div class="em"><svg width="46" height="42" viewBox="0 0 60 52" class="sc" aria-hidden="true"><path d="M30 6v38M18 46h24M10 14h40"/><path d="M10 14l-7 16h14zM50 14l-7 16h14z" fill="#f2b632"/></svg></div><h3>সামনে ওজন</h3><p>আপনার চোখের সামনেই</p></div>
+    <div class="card tc rv"><div class="em">💵</div><h3>সঙ্গে সঙ্গে নগদ</h3><p>বাকি নেই, দেরি নেই</p></div>
+    <div class="card tc rv"><div class="em">🏡</div><h3>বাড়ি পর্যন্ত আসি</h3><p>কোথাও যেতে হবে না</p></div>
+  </div>
+  <p class="fine" style="margin-top:18px">🔒 মোবাইল কেনার সময় মালিকের পরিচয় দেখে কেনা হয়।</p>
+</div></section>
+
+<section><div class="wrap" style="max-width:760px">
+  <div class="title rv"><h2>সাধারণ প্রশ্ন</h2></div>
+  <details><summary>কত গ্রাম চুল হলে নেবেন?</summary><p>কোনো ন্যূনতম পরিমাণ নেই। ৫ বা ১০ গ্রামও নেওয়া হয়।</p></details>
+  <details><summary>কী ধরনের চুল নেওয়া হয়?</summary><p>মেয়েদের মাথার আঁচড়ানো কাঁচা ও পাকা চুল। চুলের মান ও দৈর্ঘ্য দেখে চূড়ান্ত দাম হয়।</p></details>
+  <details><summary>ভাঙা বা চালু হয় না এমন ফোনও কিনবেন?</summary><p>হ্যাঁ, পুরাতন, ভাঙা ও নষ্ট ফোন কেনা হয়। অবস্থা দেখে দাম ঠিক হবে।</p></details>
+  <details><summary>বাড়িতে এসে নেবেন?</summary><p>হ্যাঁ। মেসেজ করে জানান, আপনার এলাকায় গেলে বাড়িতে এসে নেব।</p></details>
+  <details><summary>টাকা কীভাবে পাব?</summary><p>লেনদেনের সময় সঙ্গে সঙ্গে নগদ টাকা দেওয়া হয়।</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="contact rv">
+    <h2>এখনই যোগাযোগ করুন</h2>
+    <p>কী বিক্রি করতে চান, ছোট একটা মেসেজ দিলেই হবে।</p><p>📍 এরশাদের মোড়, ডেবিরডাঙ্গা বাজার, নীলফামারী বড় বাজার</p>
+    <div class="num">📞 ০১৯১৫-২০৪৩৫৯</div>
+    <div class="cta">
+      <a class="btn wa" href="https://wa.me/8801915204359" target="_blank" rel="noopener">WhatsApp করুন</a>
+      <a class="btn fb" href="https://www.facebook.com/profile.php?id=61572335180009" target="_blank" rel="noopener">Facebook-এ যান</a>
     </div>
   </div>
-</section>
+</div></section>
 
-<!-- MOBILE SECTION -->
-<section class="section" id="mobile">
-<div class="container">
+<footer><p>© ২০২৬ <strong>রাজু ভাই</strong> · পুরাতন মোবাইল ও মাথার চুল ক্রয়</p><p>📍 এরশাদের মোড়, ডেবিরডাঙ্গা বাজার, নীলফামারী বড় বাজার</p></footer>
 
-  <div class="section-title">
-    <h2>📱 পুরাতন ও ভাঙা মোবাইল ক্রয়</h2>
-    <p>পুরাতন, নষ্ট ও ভাঙা ফোন আমরা কিনে থাকি।</p>
-  </div>
-
-  <div class="phone-showcase">
-
-    <!-- BUTTON PHONE -->
-    <div class="product">
-      <div class="product-visual">
-        <svg viewBox="0 0 300 230">
-          <defs>
-            <linearGradient id="phone" x2="1" y2="1">
-              <stop stop-color="#667783"/>
-              <stop offset="1" stop-color="#172630"/>
-            </linearGradient>
-          </defs>
-          <ellipse cx="150" cy="207" rx="70" ry="9" fill="#dce4e4"/>
-          <rect x="105" y="12" width="90" height="190" rx="14" fill="url(#phone)" stroke="#111" stroke-width="3"/>
-          <rect x="114" y="28" width="72" height="75" rx="5" fill="#8c9da3"/>
-          <path d="M116 30 L183 100 M183 30 L116 100" stroke="#28343a" stroke-width="3"/>
-          <circle cx="150" cy="118" r="11" fill="#d2d9db"/>
-          <g fill="#c3cdd0">
-            <rect x="120" y="139" width="17" height="10" rx="4"/>
-            <rect x="142" y="139" width="17" height="10" rx="4"/>
-            <rect x="164" y="139" width="17" height="10" rx="4"/>
-            <rect x="120" y="155" width="17" height="10" rx="4"/>
-            <rect x="142" y="155" width="17" height="10" rx="4"/>
-            <rect x="164" y="155" width="17" height="10" rx="4"/>
-            <rect x="120" y="171" width="17" height="10" rx="4"/>
-            <rect x="142" y="171" width="17" height="10" rx="4"/>
-            <rect x="164" y="171" width="17" height="10" rx="4"/>
-          </g>
-        </svg>
-      </div>
-
-      <div class="product-info">
-        <h3>📱 পুরাতন ও ভাঙা বাটন মোবাইল</h3>
-        <div class="price">৳৫০</div>
-        <p>পুরাতন, ভাঙা ও নষ্ট বাটন ফোন কেনা হয়।</p>
-      </div>
-    </div>
-
-    <!-- TOUCH PHONE -->
-    <div class="product">
-      <div class="product-visual">
-        <svg viewBox="0 0 300 230">
-          <defs>
-            <linearGradient id="touch" x2="1" y2="1">
-              <stop stop-color="#617c91"/>
-              <stop offset="1" stop-color="#192c3c"/>
-            </linearGradient>
-          </defs>
-          <ellipse cx="150" cy="207" rx="70" ry="9" fill="#dce4e4"/>
-          <rect x="105" y="10" width="90" height="190" rx="17" fill="url(#touch)" stroke="#17232e" stroke-width="3"/>
-          <rect x="112" y="27" width="76" height="157" rx="9" fill="#a9c0c9"/>
-          <path d="M114 29 L186 180 M185 30 L114 181" stroke="#344c59" stroke-width="3"/>
-          <path d="M115 90 L150 115 L135 140 L170 163" stroke="#e5eff1" stroke-width="3" fill="none"/>
-          <circle cx="150" cy="192" r="3" fill="#dce5e8"/>
-        </svg>
-      </div>
-
-      <div class="product-info">
-        <h3>📱 পুরাতন ও ভাঙা টাচ ফোন</h3>
-        <div class="price">৳২০০ – ৳৩০০</div>
-        <p>পুরাতন ও নষ্ট টাচ স্মার্টফোন কেনা হয়।</p>
-      </div>
-    </div>
-
-  </div>
+<div class="float">
+  <a class="btn wa" href="https://wa.me/8801915204359" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn fb" href="https://www.facebook.com/profile.php?id=61572335180009" target="_blank" rel="noopener">Facebook</a>
 </div>
-</section>
 
-<!-- HAIR SECTION -->
-<section class="section" id="hair">
-<div class="container">
-
-  <div class="section-title">
-    <h2>💇‍♀️ মাথার চুল ক্রয় করা হয়</h2>
-    <p>আঁচড়ানো কাঁচা ও পাকা মাথার চুল কেনা হয়।</p>
-  </div>
-
-  <div class="hair-grid">
-
-    <!-- RAW HAIR -->
-    <div class="hair-card">
-      <div class="hair-visual">
-        <svg viewBox="0 0 400 210">
-          <defs>
-            <linearGradient id="blackhair" x2="0" y2="1">
-              <stop stop-color="#493126"/>
-              <stop offset=".5" stop-color="#17100d"/>
-              <stop offset="1" stop-color="#493126"/>
-            </linearGradient>
-          </defs>
-          <rect width="400" height="210" rx="12" fill="#f4f1eb"/>
-          <path d="M55 40 Q180 -5 350 35 Q370 80 340 190 Q200 215 65 190 Q35 100 55 40" fill="url(#blackhair)"/>
-          <g fill="none" stroke-linecap="round">
-            <path d="M80 30 Q110 110 100 195" stroke="#8a6650" stroke-width="4"/>
-            <path d="M100 25 Q135 110 125 195" stroke="#b18a6c" stroke-width="3"/>
-            <path d="M125 25 Q155 110 150 195" stroke="#281811" stroke-width="4"/>
-            <path d="M150 20 Q180 110 175 195" stroke="#977257" stroke-width="3"/>
-            <path d="M175 20 Q205 110 200 195" stroke="#21140f" stroke-width="4"/>
-            <path d="M200 20 Q230 110 225 195" stroke="#8c6850" stroke-width="3"/>
-            <path d="M225 25 Q255 110 250 195" stroke="#2b1c15" stroke-width="4"/>
-            <path d="M250 25 Q280 110 275 195" stroke="#a07b60" stroke-width="3"/>
-            <path d="M275 30 Q305 110 300 195" stroke="#21140f" stroke-width="4"/>
-            <path d="M300 30 Q330 110 325 190" stroke="#927057" stroke-width="3"/>
-          </g>
-        </svg>
-      </div>
-
-      <div class="hair-info">
-        <h3>⚫ আঁচড়ানো কাঁচা চুল</h3>
-        <div class="hair-price">৳১২,০০০ / কেজি</div>
-        <p>মেয়েদের মাথার আঁচড়ানো কাঁচা চুল কেনা হয়।</p>
-      </div>
-    </div>
-
-    <!-- GREY HAIR -->
-    <div class="hair-card">
-      <div class="hair-visual">
-        <svg viewBox="0 0 400 210">
-          <defs>
-            <linearGradient id="greyhair" x2="0" y2="1">
-              <stop stop-color="#d9d9d9"/>
-              <stop offset=".5" stop-color="#737373"/>
-              <stop offset="1" stop-color="#c9c9c9"/>
-            </linearGradient>
-          </defs>
-          <rect width="400" height="210" rx="12" fill="#f1f2f3"/>
-          <path d="M55 40 Q180 -5 350 35 Q370 80 340 190 Q200 215 65 190 Q35 100 55 40" fill="url(#greyhair)"/>
-          <g fill="none" stroke-linecap="round">
-            <path d="M80 30 Q110 110 100 195" stroke="#fff" stroke-width="4"/>
-            <path d="M100 25 Q135 110 125 195" stroke="#656565" stroke-width="3"/>
-            <path d="M125 25 Q155 110 150 195" stroke="#f8f8f8" stroke-width="4"/>
-            <path d="M150 20 Q180 110 175 195" stroke="#777" stroke-width="3"/>
-            <path d="M175 20 Q205 110 200 195" stroke="#eee" stroke-width="4"/>
-            <path d="M200 20 Q230 110 225 195" stroke="#626262" stroke-width="3"/>
-            <path d="M225 25 Q255 110 250 195" stroke="#fff" stroke-width="4"/>
-            <path d="M250 25 Q280 110 275 195" stroke="#777" stroke-width="3"/>
-            <path d="M275 30 Q305 110 300 195" stroke="#f5f5f5" stroke-width="4"/>
-            <path d="M300 30 Q330 110 325 190" stroke="#666" stroke-width="3"/>
-          </g>
-        </svg>
-      </div>
-
-      <div class="hair-info">
-        <h3>⚪ আঁচড়ানো পাকা চুল</h3>
-        <div class="hair-price">৳৪,৫০০ / কেজি</div>
-        <p>মেয়েদের মাথার আঁচড়ানো পাকা চুল কেনা হয়।</p>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="notice">
-    <h3>⭐ অল্প পরিমাণ চুল হলেও বিক্রি করতে পারবেন!</h3>
-    <p>
-      ১০০ বা ২০০ গ্রাম হওয়া বাধ্যতামূলক নয়।<br>
-      <strong>মাত্র ৫ গ্রাম, ১০ গ্রাম অথবা যেকোনো অল্প পরিমাণ চুলও নেওয়া হয়।</strong>
-    </p>
-  </div>
-
-</div>
-</section>
-
-<!-- BENEFITS -->
-<section class="section">
-<div class="container">
-  <div class="section-title">
-    <h2>আমাদের কাছে কেন বিক্রি করবেন?</h2>
-    <p>সহজ ও বিশ্বস্ত কেনাবেচা</p>
-  </div>
-
-  <div class="benefits">
-    <div class="benefit">
-      <div class="emoji">🤝</div>
-      <h3>বিশ্বস্ত লেনদেন</h3>
-      <p>সরাসরি যোগাযোগ করে বিক্রি করুন।</p>
-    </div>
-
-    <div class="benefit">
-      <div class="emoji">💰</div>
-      <h3>নির্ধারিত রেট</h3>
-      <p>প্রকাশিত রেট অনুযায়ী কেনা হয়।</p>
-    </div>
-
-    <div class="benefit">
-      <div class="emoji">📍</div>
-      <h3>স্থানীয় ঠিকানা</h3>
-      <p>আমাদের ঠিকানায় যোগাযোগ করুন।</p>
-    </div>
-  </div>
-</div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact" id="contact">
-<div class="container">
-
-  <div class="section-title">
-    <h2>📞 যোগাযোগ করুন</h2>
-    <p>যেকোনো পণ্য বিক্রি করতে সরাসরি মেসেজ দিন।</p>
-  </div>
-
-  <div class="contact-grid">
-
-    <div class="contact-box">
-      <h3>রাজু ভাই</h3>
-
-      <p>👤 <strong>ক্রেতার নাম:</strong> রাজু ভাই</p>
-
-      <p>📍 <strong>ঠিকানা:</strong><br>
-      এরশাদের মোড়, ডেবিরডাঙ্গা বাজার, নীলফামারী বড় বাজার</p>
-
-      <p>📱 <strong>Facebook:</strong><br>
-      <a href="https://www.facebook.com/profile.php?id=61572335180009" target="_blank" rel="noopener">
-      Facebook প্রোফাইলে যোগাযোগ করুন
-      </a></p>
-
-      <a class="btn" style="margin-top:15px"
-      href="https://www.facebook.com/profile.php?id=61572335180009"
-      target="_blank" rel="noopener">
-      Facebook খুলুন
-      </a>
-    </div>
-
-    <div class="contact-box">
-      <h3>✉️ ছোট্ট ইনবক্স</h3>
-      <p>আপনি কী বিক্রি করতে চান, নিচে লিখে মেসেজ পাঠান।</p>
-
-      <form id="messageForm">
-        <label>আপনার নাম</label>
-        <input type="text" id="customerName" placeholder="আপনার নাম লিখুন" required>
-
-        <label>আপনার মেসেজ</label>
-        <textarea id="customerMessage" placeholder="যেমন: আমার কাছে ১০ গ্রাম চুল আছে..." required></textarea>
-
-        <button class="btn" type="submit">মেসেজ পাঠান ↗</button>
-      </form>
-
-      <div id="status"></div>
-      <p style="font-size:12px">
-        মেসেজটি কপি হবে এবং Facebook প্রোফাইল খুলবে। সেখানে মেসেজটি পেস্ট করে পাঠাবেন।
-      </p>
-    </div>
-
-  </div>
-</div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <p>© ২০২৬ <strong>রাজু ভাই ক্রয় কেন্দ্র</strong></p>
-  <p>পুরাতন মোবাইল ও মাথার চুল ক্রয় করা হয়।</p>
-  <p>ঠিকানা: এরশাদের মোড়, ডেবিরডাঙ্গা বাজার, নীলফামারী বড় বাজার</p>
-</footer>
-
-<!-- JAVASCRIPT -->
 <script>
-const form = document.getElementById("messageForm");
-const statusBox = document.getElementById("status");
-
-const facebookURL =
-"https://www.facebook.com/profile.php?id=61572335180009";
-
-form.addEventListener("submit", async function(e){
-  e.preventDefault();
-
-  const name = document.getElementById("customerName").value.trim();
-  const message = document.getElementById("customerMessage").value.trim();
-
-  if(!name || !message){
-    statusBox.textContent = "দয়া করে নাম ও মেসেজ লিখুন।";
-    return;
-  }
-
-  const fullMessage =
-    "রাজু ভাই, আমার নাম: " + name +
-    "\nআমার মেসেজ: " + message;
-
-  // Facebook খুলবে
-  window.open(facebookURL, "_blank");
-
-  // মেসেজ কপি হবে
-  try{
-    await navigator.clipboard.writeText(fullMessage);
-    statusBox.textContent =
-      "মেসেজ কপি হয়েছে! Facebook-এ গিয়ে পেস্ট করে পাঠিয়ে দিন।";
-  }catch(error){
-    statusBox.textContent =
-      "Facebook খুলেছে। মেসেজটি কপি করে সেখানে পাঠান।";
-  }
-});
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.1});
+  els.forEach(function(e){io.observe(e)});
+})();
 </script>
-
 </body>
 </html>
-
