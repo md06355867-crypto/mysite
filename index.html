@@ -1,301 +1,624 @@
+k
+
 <!DOCTYPE html>
 <html lang="bn">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>রহস্যের ডায়েরি</title>
+<meta name="theme-color" content="#ffffff">
+<title>রাজু ভাই | পুরাতন মোবাইল ও চুল ক্রয় কেন্দ্র</title>
 
 <style>
+*{margin:0;padding:0;box-sizing:border-box}
+
 body{
-margin:0;
-font-family:Arial,sans-serif;
-background:#0f0f0f;
-color:#fff;
-transition:0.3s;
+  font-family:"Noto Sans Bengali","Hind Siliguri",Arial,sans-serif;
+  background:#f7f9fc;
+  color:#172033;
+  line-height:1.7;
 }
 
-body.light{
-background:#f2f2f2;
-color:#111;
-}
+a{text-decoration:none;color:inherit}
+.container{width:92%;max-width:1120px;margin:auto}
 
 header{
-background:#1c1c1c;
-padding:15px;
-text-align:center;
-color:#ff4444;
-font-size:22px;
-position:relative;
+  background:#fff;
+  border-bottom:1px solid #e8edf3;
+  position:sticky;
+  top:0;
+  z-index:20;
 }
 
-body.light header{
-background:#fff;
-color:#d10000;
+.nav{
+  min-height:65px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
 }
 
-.credit{
-font-size:10px;
-color:#888;
-margin-top:4px;
+.logo{font-size:23px;font-weight:900;color:#087c59}
+.logo span{color:#172033}
+
+.nav a{
+  background:#087c59;
+  color:white;
+  padding:9px 17px;
+  border-radius:9px;
+  font-size:14px;
 }
 
-.toggle{
-position:absolute;
-right:10px;
-top:10px;
-cursor:pointer;
-padding:6px 10px;
-background:#333;
-border-radius:5px;
-font-size:12px;
-color:#fff;
+.pinned-address{
+  background:#087c59;
+  color:white;
+  text-align:center;
+  padding:9px 8px;
+  font-size:13px;
+  font-weight:bold;
 }
 
-.toggle:hover{background:#555;}
-
-.container{
-padding:15px;
-max-width:700px;
-margin:auto;
+.hero{
+  padding:75px 15px;
+  text-align:center;
+  background:linear-gradient(135deg,#eafff5,#f5faff);
 }
 
-#storyList{
-display:grid;
-grid-template-columns:repeat(2, 1fr);
-gap:10px;
+.hero h1{font-size:36px;color:#123c31;margin-bottom:12px}
+.hero p{color:#526273;font-size:17px}
+
+.hero-buttons{
+  margin-top:25px;
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
 }
 
-.story{
-background:#1e1e1e;
-padding:12px;
-cursor:pointer;
-border-radius:6px;
-border-left:4px solid transparent;
+.btn{
+  display:inline-block;
+  padding:12px 23px;
+  border-radius:10px;
+  font-weight:bold;
+  background:#087c59;
+  color:white;
+  border:0;
+  cursor:pointer;
+  font-size:15px;
 }
 
-.story:hover{background:#2a2a2a;}
-.story.active{border-left:4px solid #00ff99;}
-
-#content{
-margin-top:15px;
-padding:15px;
-background:#111;
-min-height:250px;
-border:1px solid #333;
-white-space:pre-line;
-border-radius:6px;
-line-height:1.7;
+.btn.secondary{
+  background:#fff;
+  color:#087c59;
+  border:1px solid #087c59;
 }
 
-body.light #content{
-background:#fff;
-border:1px solid #ccc;
+.section{padding:60px 0}
+
+.section-title{
+  text-align:center;
+  margin-bottom:32px;
 }
 
-.controls{
-margin-top:10px;
-display:flex;
-gap:10px;
+.section-title h2{font-size:29px;color:#172f43}
+.section-title p{color:#718096;margin-top:5px}
+
+/* MOBILE CARDS */
+.phone-showcase{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
 }
 
-button{
-flex:1;
-padding:10px;
-cursor:pointer;
-border:none;
-background:#444;
-color:#fff;
-border-radius:5px;
+.product{
+  background:white;
+  border:1px solid #e8edf3;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 5px 20px rgba(20,40,60,.05);
+  transition:.25s;
 }
 
-button:hover{background:#666;}
+.product:hover{
+  transform:translateY(-5px);
+  box-shadow:0 12px 25px #10203012;
+}
 
-.ad-banner{
-margin-top:20px;
-padding:12px;
-background:linear-gradient(45deg,#ff4444,#ff9900);
-color:white;
-text-align:center;
-font-weight:bold;
-border-radius:8px;
+.product-visual{
+  height:240px;
+  background:linear-gradient(145deg,#edf4f3,#ffffff);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:15px;
+}
+
+.product-visual svg{width:100%;height:100%;max-width:280px}
+
+.product-info{padding:19px}
+.product-info h3{font-size:19px;margin-bottom:7px}
+
+.price{
+  font-size:23px;
+  font-weight:900;
+  color:#087c59;
+}
+
+.product-info p{
+  font-size:14px;
+  color:#748092;
+  margin-top:5px;
+}
+
+/* HAIR SECTION */
+.hair-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
+}
+
+.hair-card{
+  background:white;
+  border:1px solid #e8edf3;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 5px 20px rgba(20,40,60,.04);
+}
+
+.hair-visual{
+  height:230px;
+  background:linear-gradient(145deg,#f5f3ef,#ffffff);
+  padding:12px;
+}
+
+.hair-visual svg{width:100%;height:100%}
+
+.hair-info{padding:20px}
+.hair-info h3{font-size:21px}
+
+.hair-price{
+  font-size:25px;
+  color:#087c59;
+  font-weight:900;
+}
+
+.hair-info p{color:#687789;font-size:14px}
+
+.notice{
+  background:#eafff4;
+  border:1px solid #b8ead2;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+  margin-top:28px;
+}
+
+.notice h3{font-size:22px;color:#087c59}
+.notice p{color:#385c4e;margin-top:8px}
+.notice strong{color:#075e42}
+
+/* BENEFITS */
+.benefits{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+  margin-top:25px;
+}
+
+.benefit{
+  background:white;
+  padding:22px;
+  border-radius:13px;
+  text-align:center;
+  border:1px solid #e9edf2;
+}
+
+.benefit .emoji{font-size:30px}
+.benefit h3{font-size:17px;margin-top:8px}
+.benefit p{font-size:13px;color:#718096}
+
+/* CONTACT */
+.contact{
+  background:#eaf3f0;
+  padding:55px 0;
+}
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+
+.contact-box{
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 5px 20px #00000008;
+}
+
+.contact-box h3{font-size:22px;margin-bottom:15px}
+
+.contact-box p{
+  margin:12px 0;
+  color:#566575;
+  word-break:break-word;
+}
+
+.contact-box a{color:#087c59;font-weight:bold}
+
+input,textarea{
+  width:100%;
+  padding:13px;
+  border:1px solid #dce3e9;
+  border-radius:9px;
+  margin:8px 0 14px;
+  font-family:inherit;
+  font-size:15px;
+  outline:none;
+}
+
+input:focus,textarea:focus{border-color:#087c59}
+
+textarea{height:115px;resize:vertical}
+
+#status{font-size:13px;color:#087c59;margin-top:10px}
+
+footer{
+  background:#172b30;
+  color:#dce8e3;
+  padding:25px 10px;
+  text-align:center;
+  font-size:14px;
+}
+
+footer strong{color:#64d9a9}
+
+@media(max-width:750px){
+  .phone-showcase{grid-template-columns:1fr}
+  .hair-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .benefits{grid-template-columns:1fr}
+  .hero h1{font-size:28px}
+}
+
+@media(max-width:430px){
+  .logo{font-size:19px}
+  .nav a{font-size:12px;padding:8px 11px}
+  .hero{padding:55px 10px}
+  .section{padding:45px 0}
+  .pinned-address{font-size:11px}
 }
 </style>
-
 </head>
 
 <body>
 
+<!-- HEADER -->
 <header>
-🕵️ রহস্যের ডায়েরি
-<div class="credit">Powered by Raju</div>
-<div class="toggle" onclick="toggleMode()">Mode</div>
+  <div class="container nav">
+    <div class="logo">রাজু ভাই <span>ক্রয় কেন্দ্র</span></div>
+    <a href="#contact">যোগাযোগ করুন</a>
+  </div>
+
+  <div class="pinned-address">
+    📍 এরশাদের মোড়, ডেবিরডাঙ্গা বাজার, নীলফামারী বড় বাজার
+  </div>
 </header>
 
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h1>পুরাতন মোবাইল ও চুল বিক্রি করুন</h1>
+    <p>আপনার পুরাতন ও ভাঙা মোবাইল এবং মাথার চুল আমরা কিনে থাকি।</p>
+    <p><strong>বিশ্বাসের সাথে ন্যায্য দামে কেনাবেচা।</strong></p>
+
+    <div class="hero-buttons">
+      <a class="btn" href="#mobile">মোবাইল বিক্রি করুন</a>
+      <a class="btn secondary" href="#hair">চুল বিক্রি করুন</a>
+    </div>
+  </div>
+</section>
+
+<!-- MOBILE SECTION -->
+<section class="section" id="mobile">
 <div class="container">
 
-<div id="storyList"></div>
-<div id="content">📖 গল্প লোড হচ্ছে...</div>
+  <div class="section-title">
+    <h2>📱 পুরাতন ও ভাঙা মোবাইল ক্রয়</h2>
+    <p>পুরাতন, নষ্ট ও ভাঙা ফোন আমরা কিনে থাকি।</p>
+  </div>
 
-<div class="controls">
-<button onclick="prevStory()">⬅ Prev</button>
-<button onclick="nextStory()">Next ➡</button>
+  <div class="phone-showcase">
+
+    <!-- BUTTON PHONE -->
+    <div class="product">
+      <div class="product-visual">
+        <svg viewBox="0 0 300 230">
+          <defs>
+            <linearGradient id="phone" x2="1" y2="1">
+              <stop stop-color="#667783"/>
+              <stop offset="1" stop-color="#172630"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="150" cy="207" rx="70" ry="9" fill="#dce4e4"/>
+          <rect x="105" y="12" width="90" height="190" rx="14" fill="url(#phone)" stroke="#111" stroke-width="3"/>
+          <rect x="114" y="28" width="72" height="75" rx="5" fill="#8c9da3"/>
+          <path d="M116 30 L183 100 M183 30 L116 100" stroke="#28343a" stroke-width="3"/>
+          <circle cx="150" cy="118" r="11" fill="#d2d9db"/>
+          <g fill="#c3cdd0">
+            <rect x="120" y="139" width="17" height="10" rx="4"/>
+            <rect x="142" y="139" width="17" height="10" rx="4"/>
+            <rect x="164" y="139" width="17" height="10" rx="4"/>
+            <rect x="120" y="155" width="17" height="10" rx="4"/>
+            <rect x="142" y="155" width="17" height="10" rx="4"/>
+            <rect x="164" y="155" width="17" height="10" rx="4"/>
+            <rect x="120" y="171" width="17" height="10" rx="4"/>
+            <rect x="142" y="171" width="17" height="10" rx="4"/>
+            <rect x="164" y="171" width="17" height="10" rx="4"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="product-info">
+        <h3>📱 পুরাতন ও ভাঙা বাটন মোবাইল</h3>
+        <div class="price">৳৫০</div>
+        <p>পুরাতন, ভাঙা ও নষ্ট বাটন ফোন কেনা হয়।</p>
+      </div>
+    </div>
+
+    <!-- TOUCH PHONE -->
+    <div class="product">
+      <div class="product-visual">
+        <svg viewBox="0 0 300 230">
+          <defs>
+            <linearGradient id="touch" x2="1" y2="1">
+              <stop stop-color="#617c91"/>
+              <stop offset="1" stop-color="#192c3c"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="150" cy="207" rx="70" ry="9" fill="#dce4e4"/>
+          <rect x="105" y="10" width="90" height="190" rx="17" fill="url(#touch)" stroke="#17232e" stroke-width="3"/>
+          <rect x="112" y="27" width="76" height="157" rx="9" fill="#a9c0c9"/>
+          <path d="M114 29 L186 180 M185 30 L114 181" stroke="#344c59" stroke-width="3"/>
+          <path d="M115 90 L150 115 L135 140 L170 163" stroke="#e5eff1" stroke-width="3" fill="none"/>
+          <circle cx="150" cy="192" r="3" fill="#dce5e8"/>
+        </svg>
+      </div>
+
+      <div class="product-info">
+        <h3>📱 পুরাতন ও ভাঙা টাচ ফোন</h3>
+        <div class="price">৳২০০ – ৳৩০০</div>
+        <p>পুরাতন ও নষ্ট টাচ স্মার্টফোন কেনা হয়।</p>
+      </div>
+    </div>
+
+  </div>
 </div>
+</section>
 
-<!-- ORIGINAL AD -->
-<a href="http://www.cv-666.biz/?r=zlf7919" target="_blank">
-<div class="ad-banner">🎯 Special Offer - Click Here</div>
-</a>
+<!-- HAIR SECTION -->
+<section class="section" id="hair">
+<div class="container">
 
-<!-- ADDED FACEBOOK LINK -->
-<a href="https://www.facebook.com/profile.php?id=61572335180009" target="_blank">
-<div class="ad-banner">📘 Visit My Facebook Profile</div>
-</a>
+  <div class="section-title">
+    <h2>💇‍♀️ মাথার চুল ক্রয় করা হয়</h2>
+    <p>আঁচড়ানো কাঁচা ও পাকা মাথার চুল কেনা হয়।</p>
+  </div>
+
+  <div class="hair-grid">
+
+    <!-- RAW HAIR -->
+    <div class="hair-card">
+      <div class="hair-visual">
+        <svg viewBox="0 0 400 210">
+          <defs>
+            <linearGradient id="blackhair" x2="0" y2="1">
+              <stop stop-color="#493126"/>
+              <stop offset=".5" stop-color="#17100d"/>
+              <stop offset="1" stop-color="#493126"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="210" rx="12" fill="#f4f1eb"/>
+          <path d="M55 40 Q180 -5 350 35 Q370 80 340 190 Q200 215 65 190 Q35 100 55 40" fill="url(#blackhair)"/>
+          <g fill="none" stroke-linecap="round">
+            <path d="M80 30 Q110 110 100 195" stroke="#8a6650" stroke-width="4"/>
+            <path d="M100 25 Q135 110 125 195" stroke="#b18a6c" stroke-width="3"/>
+            <path d="M125 25 Q155 110 150 195" stroke="#281811" stroke-width="4"/>
+            <path d="M150 20 Q180 110 175 195" stroke="#977257" stroke-width="3"/>
+            <path d="M175 20 Q205 110 200 195" stroke="#21140f" stroke-width="4"/>
+            <path d="M200 20 Q230 110 225 195" stroke="#8c6850" stroke-width="3"/>
+            <path d="M225 25 Q255 110 250 195" stroke="#2b1c15" stroke-width="4"/>
+            <path d="M250 25 Q280 110 275 195" stroke="#a07b60" stroke-width="3"/>
+            <path d="M275 30 Q305 110 300 195" stroke="#21140f" stroke-width="4"/>
+            <path d="M300 30 Q330 110 325 190" stroke="#927057" stroke-width="3"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="hair-info">
+        <h3>⚫ আঁচড়ানো কাঁচা চুল</h3>
+        <div class="hair-price">৳১২,০০০ / কেজি</div>
+        <p>মেয়েদের মাথার আঁচড়ানো কাঁচা চুল কেনা হয়।</p>
+      </div>
+    </div>
+
+    <!-- GREY HAIR -->
+    <div class="hair-card">
+      <div class="hair-visual">
+        <svg viewBox="0 0 400 210">
+          <defs>
+            <linearGradient id="greyhair" x2="0" y2="1">
+              <stop stop-color="#d9d9d9"/>
+              <stop offset=".5" stop-color="#737373"/>
+              <stop offset="1" stop-color="#c9c9c9"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="210" rx="12" fill="#f1f2f3"/>
+          <path d="M55 40 Q180 -5 350 35 Q370 80 340 190 Q200 215 65 190 Q35 100 55 40" fill="url(#greyhair)"/>
+          <g fill="none" stroke-linecap="round">
+            <path d="M80 30 Q110 110 100 195" stroke="#fff" stroke-width="4"/>
+            <path d="M100 25 Q135 110 125 195" stroke="#656565" stroke-width="3"/>
+            <path d="M125 25 Q155 110 150 195" stroke="#f8f8f8" stroke-width="4"/>
+            <path d="M150 20 Q180 110 175 195" stroke="#777" stroke-width="3"/>
+            <path d="M175 20 Q205 110 200 195" stroke="#eee" stroke-width="4"/>
+            <path d="M200 20 Q230 110 225 195" stroke="#626262" stroke-width="3"/>
+            <path d="M225 25 Q255 110 250 195" stroke="#fff" stroke-width="4"/>
+            <path d="M250 25 Q280 110 275 195" stroke="#777" stroke-width="3"/>
+            <path d="M275 30 Q305 110 300 195" stroke="#f5f5f5" stroke-width="4"/>
+            <path d="M300 30 Q330 110 325 190" stroke="#666" stroke-width="3"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="hair-info">
+        <h3>⚪ আঁচড়ানো পাকা চুল</h3>
+        <div class="hair-price">৳৪,৫০০ / কেজি</div>
+        <p>মেয়েদের মাথার আঁচড়ানো পাকা চুল কেনা হয়।</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="notice">
+    <h3>⭐ অল্প পরিমাণ চুল হলেও বিক্রি করতে পারবেন!</h3>
+    <p>
+      ১০০ বা ২০০ গ্রাম হওয়া বাধ্যতামূলক নয়।<br>
+      <strong>মাত্র ৫ গ্রাম, ১০ গ্রাম অথবা যেকোনো অল্প পরিমাণ চুলও নেওয়া হয়।</strong>
+    </p>
+  </div>
 
 </div>
+</section>
 
+<!-- BENEFITS -->
+<section class="section">
+<div class="container">
+  <div class="section-title">
+    <h2>আমাদের কাছে কেন বিক্রি করবেন?</h2>
+    <p>সহজ ও বিশ্বস্ত কেনাবেচা</p>
+  </div>
+
+  <div class="benefits">
+    <div class="benefit">
+      <div class="emoji">🤝</div>
+      <h3>বিশ্বস্ত লেনদেন</h3>
+      <p>সরাসরি যোগাযোগ করে বিক্রি করুন।</p>
+    </div>
+
+    <div class="benefit">
+      <div class="emoji">💰</div>
+      <h3>নির্ধারিত রেট</h3>
+      <p>প্রকাশিত রেট অনুযায়ী কেনা হয়।</p>
+    </div>
+
+    <div class="benefit">
+      <div class="emoji">📍</div>
+      <h3>স্থানীয় ঠিকানা</h3>
+      <p>আমাদের ঠিকানায় যোগাযোগ করুন।</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="container">
+
+  <div class="section-title">
+    <h2>📞 যোগাযোগ করুন</h2>
+    <p>যেকোনো পণ্য বিক্রি করতে সরাসরি মেসেজ দিন।</p>
+  </div>
+
+  <div class="contact-grid">
+
+    <div class="contact-box">
+      <h3>রাজু ভাই</h3>
+
+      <p>👤 <strong>ক্রেতার নাম:</strong> রাজু ভাই</p>
+
+      <p>📍 <strong>ঠিকানা:</strong><br>
+      এরশাদের মোড়, ডেবিরডাঙ্গা বাজার, নীলফামারী বড় বাজার</p>
+
+      <p>📱 <strong>Facebook:</strong><br>
+      <a href="https://www.facebook.com/profile.php?id=61572335180009" target="_blank" rel="noopener">
+      Facebook প্রোফাইলে যোগাযোগ করুন
+      </a></p>
+
+      <a class="btn" style="margin-top:15px"
+      href="https://www.facebook.com/profile.php?id=61572335180009"
+      target="_blank" rel="noopener">
+      Facebook খুলুন
+      </a>
+    </div>
+
+    <div class="contact-box">
+      <h3>✉️ ছোট্ট ইনবক্স</h3>
+      <p>আপনি কী বিক্রি করতে চান, নিচে লিখে মেসেজ পাঠান।</p>
+
+      <form id="messageForm">
+        <label>আপনার নাম</label>
+        <input type="text" id="customerName" placeholder="আপনার নাম লিখুন" required>
+
+        <label>আপনার মেসেজ</label>
+        <textarea id="customerMessage" placeholder="যেমন: আমার কাছে ১০ গ্রাম চুল আছে..." required></textarea>
+
+        <button class="btn" type="submit">মেসেজ পাঠান ↗</button>
+      </form>
+
+      <div id="status"></div>
+      <p style="font-size:12px">
+        মেসেজটি কপি হবে এবং Facebook প্রোফাইল খুলবে। সেখানে মেসেজটি পেস্ট করে পাঠাবেন।
+      </p>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© ২০২৬ <strong>রাজু ভাই ক্রয় কেন্দ্র</strong></p>
+  <p>পুরাতন মোবাইল ও মাথার চুল ক্রয় করা হয়।</p>
+  <p>ঠিকানা: এরশাদের মোড়, ডেবিরডাঙ্গা বাজার, নীলফামারী বড় বাজার</p>
+</footer>
+
+<!-- JAVASCRIPT -->
 <script>
+const form = document.getElementById("messageForm");
+const statusBox = document.getElementById("status");
 
-const stories = [
+const facebookURL =
+"https://www.facebook.com/profile.php?id=61572335180009";
 
-{
-title:"১. অচেনা ফোন কল",
-text:"রাত ৩টা...\nঅন্ধকার ঘর...\nফোন হঠাৎ বেজে উঠল...\nUnknown নাম...\nআমি চুপ করে থাকলাম...\nআবার বাজল...\nআমি ধরলাম...\nভারী নিঃশ্বাস...\nকেউ কথা বলে না...\nহঠাৎ ফিসফিস...\n'তুমি একা নও...'\nআলো কমে গেল...\nপর্দা নড়ছে...\nফোন আবার বাজে...\nআমার নিজের কণ্ঠ...\n'পিছনে তাকিও না...'\nআমি ঘুরলাম...\nকেউ নেই...\nকিন্তু আয়নায় আমি না...\nদেয়াল ঠান্ডা হয়ে গেল..."
-},
+form.addEventListener("submit", async function(e){
+  e.preventDefault();
 
-{
-title:"২. অদৃশ্য ফাইল",
-text:"অফিসে আমি একা...\nরাত গভীর...\n৭ নম্বর ফাইল খুঁজছি...\nকোথাও নেই...\nড্রয়ার খালি...\nস্ক্রিন কালো...\nহঠাৎ লেখা...\nFILE 7 DELETED...\nআমি ভয় পেলাম...\nআরেক লাইন...\nYOU ARE FILE 8...\nকীবোর্ড নিজে টাইপ করছে...\nআমার নাম...\nঠিকানা...\nপেছনে শব্দ...\nআমি ঘুরলাম...\nকেউ নেই...\nকিন্তু আমি চেয়ারে নেই...\nস্ক্রিন আবার জ্বলে উঠল..."
-},
+  const name = document.getElementById("customerName").value.trim();
+  const message = document.getElementById("customerMessage").value.trim();
 
-{
-title:"৩. আয়নার রহস্য",
-text:"পুরনো ঘর...\nবড় আয়না...\nআমি তাকালাম...\nপ্রতিচ্ছবি দেরিতে...\nহঠাৎ হাসল...\nআমি না...\nহাত তুলল...\nআমি নড়িনি...\nআয়না কাঁপছে...\nহঠাৎ আলো নিভে গেল...\nশুধু চোখ...\n'তুমি দেরি করেছো...'\nকাচ ফাটল...\nঠান্ডা বাতাস...\nআমি পিছালাম...\nদরজা বন্ধ...\nআমি আটকা...\nআয়নার ভেতর কিছু নড়ছে..."
-},
+  if(!name || !message){
+    statusBox.textContent = "দয়া করে নাম ও মেসেজ লিখুন।";
+    return;
+  }
 
-{
-title:"৪. খালি ফ্ল্যাট",
-text:"৫ বছর খালি...\nরাত হলে শব্দ...\nচেয়ার নড়ে...\nহাঁটার শব্দ...\nনক হলো দরজায়...\nআমি খুললাম...\nকেউ নেই...\nশুধু ভেজা পা...\nভেতরে ঢুকছে...\nদেয়ালে ছাপ...\nআলো কাঁপছে...\nদরজা বন্ধ...\nঠান্ডা বাতাস...\n'আমরা এসেছি...'\nআমি চিৎকার...\nবাতি নিভে গেল...\nছায়া ঘর ভরল..."
-},
+  const fullMessage =
+    "রাজু ভাই, আমার নাম: " + name +
+    "\nআমার মেসেজ: " + message;
 
-{
-title:"৫. Room 7",
-text:"বন্ধ রুম...\nসবাই ভয় পায়...\nআমি ঢুকলাম...\nধুলো...\nবোর্ডে লেখা...\nWELCOME BACK...\nনিজে নিজে লেখা...\nসবাই তাকাল...\nচোখ নেই...\nএকজন বলল...\n'তুই ফিরলি কেন?'\nদরজা বন্ধ...\nআলো নিভে গেল...\nঘর বড় হচ্ছে...\nআমি দৌড়াই...\nপা নেই...\nশুধু ফাঁকা পথ..."
-},
+  // Facebook খুলবে
+  window.open(facebookURL, "_blank");
 
-{
-title:"৬. ১৩ তলা লিফট",
-text:"১৩ তলা নেই...\nলিফট থামল...\nদরজা খুলল...\nকরিডোর...\nমেয়ে দাঁড়িয়ে...\n'দেরি করেছো...'\nআমি ভয় পেলাম...\nদরজা বন্ধ...\nআবার খুললে ১২...\nকিন্তু সে পাশে...\nআমি নিঃশ্বাস...\nলিফট চলছে...\nকেউ কথা বলে না...\nআমি আটকা...\nদেয়ালে লেখা নাম আমার..."
-},
-
-{
-title:"৭. আয়নার আমি",
-text:"আমি দেখি...\nসে দেরিতে হাসে...\nহঠাৎ বিদ্যুৎ যায়...\nকালো ঘর...\nচোখ দুটো...\nপুরো কালো...\nআয়না কাঁপে...\nহাত বের হয়...\n'আমি আসছি...'\nকাচ ফাটে...\nআমি পালাই...\nকিন্তু আমি ভিতরে...\nআয়নায় আমি নেই...\nশুধু সে...\nআমার নাম ধরে ডাকছে..."
-},
-
-{
-title:"৮. কলিং বেল",
-text:"রাত ২:৪৫...\nবেল বাজে...\nদরজা খুলি...\nকেউ নেই...\nভেজা পা...\nভেতরে ঢুকছে...\nবিছানার নিচে শব্দ...\nধীরে উঠল...\nফ্যাকাশে মুখ...\nভেজা চুল...\n'আমি ঢুকে গেছি...'\nআলো নিভে...\nদরজা বন্ধ...\nআমি আটকা...\nশ্বাস ভারী...\nকেউ পেছনে দাঁড়িয়ে..."
-},
-
-{
-title:"৯. বাস স্টপ",
-text:"শেষ বাস...\nকালো বাস...\nচোখ নেই...\nলেখা—ফিরে যাওয়া নেই...\nসব যাত্রী চুপ...\nবাস চলতে থাকে...\nএকই রাস্তা...\nবারবার...\nকেউ নামতে পারে না...\nড্রাইভার হাসে...\nআমি চিৎকার...\nদরজা বন্ধ...\nআমি আটকা...\nঘড়ি থেমে গেছে...\nসময় নেই..."
-},
-
-{
-title:"১০. DO NOT OPEN",
-text:"ইমেইল...\nDO NOT OPEN...\nআমি খুললাম...\nস্ক্রিন কালো...\nYOU ARE MESSAGE...\nক্যামেরা অন...\nআমি নেই...\nপেছনে কেউ...\n'আমি দেখছি...'\nঘর ঠান্ডা...\nআলো নিভে...\nআমি দৌড়াই...\nসব বন্ধ...\nস্ক্রিনে শুধু চোখ..."
-},
-
-{
-title:"১১. রাতের ট্রেন",
-text:"শেষ ট্রেন...\nকখনো থামে না...\nএকই স্টেশন...\nবারবার...\nযাত্রী চুপ...\nবৃদ্ধ বলল...\n'শেষ নয়...'\nজানালা অন্ধকার...\nদরজা বন্ধ...\nআমি নামতে চাই...\nপারিনা...\nট্রেন চলতেই থাকে...\nআমি আটকা...\nবাইরে শুধু অন্ধকার..."
-},
-
-{
-title:"১২. নিষিদ্ধ দরজা",
-text:"বেসমেন্ট...\nরক্ত...\nদরজা খুললাম...\nনাম ধরে ডাক...\nআমি নামলাম...\nদরজা বন্ধ...\nঅন্ধকার...\nপেছনে শ্বাস...\nকেউ কাছে...\nআমি দৌড়াই...\nজায়গা নেই...\nআমি আটকা...\nদেয়ালে আমার নাম লেখা..."
-},
-
-{
-title:"১৩. ক্যামেরা",
-text:"ছবি তুলি...\nপেছনে কেউ...\nপ্রথমে দূরে...\nপরে কাছে...\nশেষ ছবি...\nঘাড়ে হাত...\nআমি ভয় পাই...\nফ্ল্যাশ...\nকিন্তু বাস্তবে...\nসে পেছনে...\nআমি ঘুরি...\nকেউ নেই...\nকিন্তু সে আছে...\nশ্বাস আমার ঘাড়ে..."
-},
-
-{
-title:"১৪. হাসপাতাল",
-text:"রাত ডিউটি...\nচেয়ার চলে...\nরক্ত...\nলাইট ঝিম...\n'সে ফিরেছে'\nআমি ঢুকি...\nআয়নায় আমি না...\nঅন্য কেউ...\nসে হাসে...\nআমি পালাই...\nকরিডোর লম্বা...\nআমি আটকা...\nনাম ধরে ডাকছে কেউ..."
-},
-
-{
-title:"১৫. হারানো বন্ধু",
-text:"৫ বছর পর...\nদরজায় সে...\nচোখ নেই...\n'আমি ফিরে এসেছি'\nআলো নিভে...\nহাসি...\nঠান্ডা বাতাস...\nপেছনে কেউ...\nআমি ঘুরি...\nকেউ নেই...\nকিন্তু সে আছে...\nদরজার তালা নিজে খুলল..."
-},
-
-{
-title:"১৬. কালো বই",
-text:"লাইব্রেরি...\nকালো বই...\nআমার নাম...\nমৃত্যু কাল...\nকাল...\nপাতা উল্টায়...\nশ্বাস...\nপেছনে কেউ...\nআমি বুঝি...\nআমি শেষ...\nবই বন্ধ হয় না...\nনতুন পাতা খুলছে..."
-},
-
-{
-title:"১৭. ছাদ",
-text:"ছাদে শব্দ...\nআমি উঠি...\nআমি নিজে...\nকালো চোখ...\nদরজা বন্ধ...\nআমি আটকা...\n'আমি তুমি'\nআমি কাঁপি...\nদুই আমি...\nএকটা আসল...\nএকটা নয়...\nছাদে শুধু আমি না..."
-},
-
-{
-title:"১৮. গেম",
-text:"গেম...\nআমার ঘর...\nচরিত্র ঢোকে...\nদরজা খুলে যায়...\nআমি খেলি না...\nআমি খেলায়...\nস্ক্রিন ভাঙে...\nকেউ বের হয়...\nআমি পালাই...\nকিন্তু শেষ নেই...\nঘর বদলে গেছে...\nবাস্তব আর গেম এক..."
-},
-
-{
-title:"১৯. ভয়েস মেসেজ",
-text:"মৃত বন্ধু...\n'পিছনে তাকাস না'\nশ্বাস...\nছায়া...\nফোন বলে...\n'সে আছে'\nআলো নিভে...\nআমি দৌড়াই...\nকেউ পেছনে...\nঘাড়ে নিঃশ্বাস...\nশেষ...\nফোন নিজে কল দিচ্ছে..."
-},
-
-{
-title:"২০. লাল চোখ",
-text:"জানালা...\nলাল চোখ...\nধীরে কাছে...\nমুখ বিকৃত...\nজানালা খুলে...\nঠান্ডা বাতাস...\nকেউ ঢুকে...\n'শেষ'\nআলো নিভে...\nআমি চিৎকার...\nসব বন্ধ...\nঅন্ধকার শুধু আমার ভিতরে..."
-}
-
-];
-
-let current=0;
-
-const storyList=document.getElementById("storyList");
-
-stories.forEach((s,i)=>{
-let div=document.createElement("div");
-div.className="story";
-div.innerText=s.title;
-div.onclick=()=>showStory(i);
-storyList.appendChild(div);
+  // মেসেজ কপি হবে
+  try{
+    await navigator.clipboard.writeText(fullMessage);
+    statusBox.textContent =
+      "মেসেজ কপি হয়েছে! Facebook-এ গিয়ে পেস্ট করে পাঠিয়ে দিন।";
+  }catch(error){
+    statusBox.textContent =
+      "Facebook খুলেছে। মেসেজটি কপি করে সেখানে পাঠান।";
+  }
 });
-
-function showStory(id){
-current=id;
-document.querySelectorAll(".story").forEach(s=>s.classList.remove("active"));
-document.querySelectorAll(".story")[id].classList.add("active");
-document.getElementById("content").innerText=stories[id].text;
-}
-
-function nextStory(){
-if(current<stories.length-1) current++;
-showStory(current);
-}
-
-function prevStory(){
-if(current>0) current--;
-showStory(current);
-}
-
-function toggleMode(){
-document.body.classList.toggle("light");
-}
-
-showStory(0);
-
 </script>
 
 </body>
 </html>
+
